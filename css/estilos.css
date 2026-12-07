@@ -1,0 +1,136 @@
+/* estilos.css - LU Events
+   Cada bloque tiene la forma:  selector { propiedad: valor; }
+   Un punto antes del nombre (.hero) significa "la clase hero" del HTML. */
+
+/* ---------- Texto general ---------- */
+body {
+  font-family: Arial, sans-serif;   /* tipo de letra */
+  font-size: 17px;                  /* tamaño del texto */
+  line-height: 1.6;                 /* espacio entre renglones */
+  color: #1E1B33;                   /* color del texto */
+}
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: bold;
+}
+
+a {
+  color: #5B2EFF;                   /* color de los enlaces */
+}
+
+/* ---------- Botones ---------- */
+/* Botón principal de Bootstrap, pero en color violeta */
+.btn-primary {
+  background-color: #5B2EFF;
+  border-color: #5B2EFF;
+}
+.btn-primary:hover {                /* :hover = cuando el mouse está encima */
+  background-color: #4a1fe0;
+  border-color: #4a1fe0;
+}
+
+.btn-outline-primary {
+  color: #5B2EFF;
+  border-color: #5B2EFF;
+}
+.btn-outline-primary:hover {
+  background-color: #5B2EFF;
+  color: white;
+}
+
+/* Botón amarillo propio */
+.btn-sol {
+  background-color: #FFC93C;
+  color: #14122B;
+  font-weight: bold;
+  border: none;
+}
+.btn-sol:hover {
+  background-color: #ffd966;
+  color: #14122B;
+}
+
+/* ---------- Barra de navegación ---------- */
+.navbar-lu {
+  background-color: #14122B;
+}
+.navbar-lu .nav-link {
+  color: #dddddd;
+}
+.navbar-lu .nav-link:hover,
+.navbar-lu .nav-link.active {
+  color: #FFC93C;
+}
+
+/* ---------- Portada y encabezados de página ---------- */
+.hero {
+  background-color: #14122B;
+}
+.page-head {
+  background-color: #2d2380;
+}
+
+/* ---------- Pasos de "Así trabajamos contigo" ---------- */
+.paso {
+  height: 100%;
+  padding: 20px;                    /* espacio por dentro */
+  background-color: #F3F0FF;
+  border-left: 4px solid #FF5D5D;   /* línea a la izquierda */
+}
+.paso-n {                           /* el círculo con el número */
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  border-radius: 50%;               /* 50% convierte el cuadro en círculo */
+  background-color: #14122B;
+  color: #FFC93C;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* ---------- Tarjetas y bloques ---------- */
+.card-servicio .card-img-top {
+  height: 200px;                    /* todas las imágenes del mismo alto */
+  object-fit: cover;                /* la imagen llena el espacio sin deformarse */
+}
+.bloque {
+  background-color: #F3F0FF;
+}
+.banda {
+  background-color: #5B2EFF;
+}
+
+/* ---------- Galería ---------- */
+.galeria {
+  overflow: hidden;                 /* recorta lo que se sale del cuadro */
+  border-radius: 12px;              /* esquinas redondeadas */
+}
+.galeria img {
+  width: 100%;
+  transition: transform 0.4s;       /* hace el cambio suave */
+}
+.galeria:hover img {                /* al pasar el mouse sobre la galería... */
+  transform: scale(1.1);            /* ...la imagen se agranda un 10 % */
+}
+
+/* ---------- Carrusel ---------- */
+.carousel-caption {
+  background-color: rgba(20, 18, 43, 0.7);   /* negro azulado semitransparente */
+  border-radius: 10px;
+}
+
+/* ---------- Pie de página ---------- */
+.footer-lu {
+  background-color: #14122B;
+  color: white;
+}
+.footer-lu a {
+  color: #cccccc;
+  text-decoration: none;            /* quita el subrayado */
+}
+.footer-lu a:hover {
+  color: #FFC93C;
+}
